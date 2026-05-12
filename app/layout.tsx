@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { getLocale } from "next-intl/server";
+
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,22 +15,31 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Northline Hostel — City stays, hotel-minded comfort",
-  description:
-    "Book private and shared rooms in the heart of the city. Northline Hostel offers curated spaces, 24/7 staffing, and a guest-first ethos led by our CEO.",
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  ),
+  title: {
+    default: "Northline Hostel",
+    template: "%s · Northline Hostel",
+  },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const locale = await getLocale();
+
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang={locale}
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable} h-full`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="bg-background text-foreground flex min-h-full flex-col font-sans antialiased">
+        {children}
+      </body>
     </html>
   );
 }

@@ -1,0 +1,121 @@
+{
+  "Meta": {
+    "title": "Northline Hostel — Stadtzentrum-Aufenthalte mit Hotelkomfort",
+    "description": "Private und geteilte Zimmer, durchdachte Gemeinschaftsbereiche, 24/7 Personal und Führung, die Sie vor Ort treffen. Senden Sie Daten, Gruppe und Kontakt.",
+    "ogImageAlt": "Northline Hostel Lounge in der goldenen Stunde"
+  },
+  "Skip": { "toContent": "Zum Hauptinhalt springen" },
+  "Brand": { "name": "Northline", "suffix": "Hostel" },
+  "Nav": {
+    "rooms": "Zimmer",
+    "gallery": "Galerie",
+    "leadership": "Führung",
+    "book": "Buchen",
+    "reserve": "Reservieren",
+    "menu": "Menü öffnen",
+    "language": "Sprache",
+    "langEn": "English",
+    "langDe": "Deutsch",
+    "langEs": "Español"
+  },
+  "Hero": {
+    "eyebrow": "Stadtzentrum · Kuratierte Aufenthalte",
+    "title": "Ein ruhiges Hostel für Reisende, die ein gutes Bett schätzen.",
+    "subtitle": "Private Zimmer, durchdachte Gemeinschaftsräume und ein Team, das Gastfreundschaft als Handwerk versteht—nicht als Checkliste.",
+    "ctaPrimary": "Termine prüfen",
+    "ctaSecondary": "Räume ansehen",
+    "stats": {
+      "scoreLabel": "Gästescore",
+      "scoreValue": "4,9",
+      "transitLabel": "Fußweg zur Bahn",
+      "transitValue": "3 Min.",
+      "staffLabel": "Immer besetzt",
+      "staffValue": "24/7"
+    }
+  },
+  "Rooms": {
+    "eyebrow": "Zimmer & Ablauf",
+    "title": "Für Erholung gestaltet, für Begegnung gebaut.",
+    "body": "Schalldämmende Trennwände, Hotelmatratzen und dimmbares Licht. Gemeinschaftsbereiche teilen sich in ruhige und soziale Zonen—damit jede:r den Aufenthalt bekommt, den sie braucht.",
+    "bullets": {
+      "b1": "Eigenes Bad oder Gemeinschaftsbad",
+      "b2": "Schließfächer mit Steckdose",
+      "b3": "Gefiltertes Wasser auf jeder Etage",
+      "b4": "Wäscherei mit Service am selben Tag"
+    },
+    "imageAlt": "Privates Doppelzimmer mit Tageslicht"
+  },
+  "Gallery": {
+    "eyebrow": "Galerie",
+    "title": "Räume, die durchdacht wirken—nicht überfüllt.",
+    "caption": "Platzhalterfotos für Layouttests—tauschen Sie sie gegen Ihre Motive aus.",
+    "items": {
+      "i1": { "alt": "Gemeinschaftsraum mit warmem Licht" },
+      "i2": { "alt": "Schlafräume mit frischer Wäsche" },
+      "i3": { "alt": "Innenhof-Sitzplätze in der Dämmerung" },
+      "i4": { "alt": "Rezeption mit Stadtplänen" },
+      "i5": { "alt": "Frühstückstheke und Kaffee" },
+      "i6": { "alt": "Leseecke am Fenster" },
+      "i7": { "alt": "Gemeinschaftsküche mit Insel" },
+      "i8": { "alt": "Fahrradwand" },
+      "i9": { "alt": "Terrasse im Freien" },
+      "i10": { "alt": "Flur mit Kunst und Beschilderung" },
+      "i11": { "alt": "Privatzimmer mit zwei Betten" },
+      "i12": { "alt": "Waschraum mit Maschinen" },
+      "i13": { "alt": "Coworking-Tisch mit Lampen" },
+      "i14": { "alt": "Treppenhaus mit Handlauflicht" },
+      "i15": { "alt": "Fassade bei Nacht" }
+    }
+  },
+  "Ceo": {
+    "eyebrow": "Von unserer Geschäftsführung",
+    "quote": "„Ich habe Northline eröffnet, weil Budgetreisen nie bedeuten sollte: sorglose Qualität. Jede Entscheidung—Besetzung, Bettwäsche, Ruhezeiten—stellt eine Frage: würde ich meine Familie hier unterbringen?“",
+    "name": "Jordan Mercer",
+    "role": "Gründer:in & Chief Executive Officer, Northline Hostel",
+    "bio": "Jordan hat fünfzehn Jahre Boutique-Hotelgruppen skaliert, bevor Northline startete. Den direkten Draht gibt es an der Rezeption—ernsthaft. Sicherheit, Schulung und transparente Preise stehen ganz oben—nicht in Folien.",
+    "ribbon": "Barrierefreiheit und Fürsorgepflicht leiten unser Operating Model.",
+    "imageAlt": "Jordan Mercer, Chief Executive Officer",
+    "badge1": "Executive-Office vor Ort",
+    "badge2": "Quartalsweise Townhalls mit Gästen"
+  },
+  "Booking": {
+    "eyebrow": "Reservierungen",
+    "panelTitle": "Nennen Sie uns Daten und Gruppe—wir halten passende Zimmer frei.",
+    "panelImageAlt": "Rezeption und Lobby",
+    "title": "Aufenthalt anfragen",
+    "subtitle": "Formular ausfüllen—wir bestätigen Verfügbarkeit, Gesamtpreis und Check-in.",
+    "checkIn": "Anreise",
+    "checkOut": "Abreise",
+    "pickDate": "Datum wählen",
+    "rooms": "Zimmer",
+    "guests": "Gäste",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "roomsPlaceholder": "Zimmer wählen",
+    "guestsPlaceholder": "Gäste wählen",
+    "emailPlaceholder": "sie@beispiel.de",
+    "phonePlaceholder": "+49 30 00000000",
+    "submit": "Verfügbarkeit anfragen",
+    "footnote": "Antwort innerhalb eines Werktags. Keine Belastung vor Bestätigung.",
+    "successTitle": "Anfrage eingegangen",
+    "successBody": "Danke. Die Rezeption meldet sich per E-Mail oder Telefon mit Verfügbarkeit und Gesamtpreis.",
+    "anotherRequest": "Neue Anfrage senden",
+    "roomOption": "{count, plural, one {# Zimmer} other {# Zimmer}}",
+    "guestOption": "{count, plural, one {# Gast} other {# Gäste}}",
+    "validation": {
+      "date": "Bitte Datum wählen",
+      "select": "Bitte auswählen",
+      "email": "Gültige E-Mail eingeben",
+      "phone": "Gültige Telefonnummer eingeben",
+      "range": "Abreise muss nach Anreise liegen"
+    }
+  },
+  "Footer": {
+    "line1": "42 Merchant Lane · Stadtzentrum",
+    "legal": "© {year} Northline Hostel. Demo-Landing—Texte und Bilder für Produktion ersetzen."
+  },
+  "JsonLd": {
+    "hotelName": "Northline Hostel",
+    "hotelDesc": "Hostel mit Boutique-Ansatz im Zentrum: private und geteilte Zimmer, 24/7 Team und kuratierte Gemeinschaftsräume."
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "Meta": {
+    "title": "Northline Hostel — City center stays with hotel-minded comfort",
+    "description": "Private and shared rooms, curated common spaces, 24/7 staffing, and leadership you can meet on site. Request a stay with dates, party size, and contact details.",
+    "ogImageAlt": "Northline Hostel lounge at golden hour"
+  },
+  "Skip": { "toContent": "Skip to main content" },
+  "Brand": { "name": "Northline", "suffix": "Hostel" },
+  "Nav": {
+    "rooms": "Rooms",
+    "gallery": "Gallery",
+    "leadership": "Leadership",
+    "book": "Book",
+    "reserve": "Reserve",
+    "menu": "Open menu",
+    "language": "Language",
+    "langEn": "English",
+    "langDe": "Deutsch",
+    "langEs": "Español"
+  },
+  "Hero": {
+    "eyebrow": "City center · Curated stays",
+    "title": "A calm hostel for travelers who still love a well-made bed.",
+    "subtitle": "Private rooms, thoughtful shared spaces, and a team that treats hospitality like craft—not a checklist.",
+    "ctaPrimary": "Check dates",
+    "ctaSecondary": "View spaces",
+    "stats": {
+      "scoreLabel": "Guest score",
+      "scoreValue": "4.9",
+      "transitLabel": "Walk to transit",
+      "transitValue": "3 min",
+      "staffLabel": "Always staffed",
+      "staffValue": "24/7"
+    }
+  },
+  "Rooms": {
+    "eyebrow": "Rooms & flow",
+    "title": "Designed for rest, built for connection.",
+    "body": "Sound-reducing partitions, hotel-grade mattresses, and lighting you can actually dim. Common areas are arranged in quiet zones and social zones so everyone gets the stay they need.",
+    "bullets": {
+      "b1": "En-suite and shared bath options",
+      "b2": "Lockers with power inside",
+      "b3": "Filtered water on every floor",
+      "b4": "Laundry with same-day service"
+    },
+    "imageAlt": "Private double room with natural light"
+  },
+  "Gallery": {
+    "eyebrow": "Gallery",
+    "title": "Spaces that feel considered, not crowded.",
+    "caption": "Placeholder photography for layout testing—swap in your property shots when ready.",
+    "items": {
+      "i1": { "alt": "Shared lounge with warm lighting" },
+      "i2": { "alt": "Dormitory beds with crisp linens" },
+      "i3": { "alt": "Courtyard seating at dusk" },
+      "i4": { "alt": "Reception desk and local maps" },
+      "i5": { "alt": "Breakfast bar and coffee station" },
+      "i6": { "alt": "Reading nook by the window" },
+      "i7": { "alt": "Shared kitchen island" },
+      "i8": { "alt": "Bike storage wall" },
+      "i9": { "alt": "Outdoor terrace seating" },
+      "i10": { "alt": "Hallway artwork and wayfinding" },
+      "i11": { "alt": "Private twin room detail" },
+      "i12": { "alt": "Laundry room machines" },
+      "i13": { "alt": "Co-working bench with lamps" },
+      "i14": { "alt": "Stairwell with handrail lighting" },
+      "i15": { "alt": "Night exterior facade" }
+    }
+  },
+  "Ceo": {
+    "eyebrow": "From our CEO",
+    "quote": "“I opened Northline because budget travel should never mean careless comfort. Every decision we make—staffing ratios, linen partners, quiet hours—runs through one question: would I put my own family here?”",
+    "name": "Jordan Mercer",
+    "role": "Founder & Chief Executive Officer, Northline Hostel",
+    "bio": "Jordan spent fifteen years scaling boutique hotel groups before launching Northline. You will find their direct line at reception—seriously. Guest safety, staff training, and transparent pricing sit at the top of our leadership agenda, not slide decks.",
+    "ribbon": "Accessibility and duty of care lead our operating model.",
+    "imageAlt": "Jordan Mercer, Chief Executive Officer",
+    "badge1": "On-site executive office",
+    "badge2": "Quarterly town halls with guests"
+  },
+  "Booking": {
+    "eyebrow": "Reservations",
+    "panelTitle": "Tell us your dates and party size—we will hold the best-fit rooms.",
+    "panelImageAlt": "Concierge desk and lobby",
+    "title": "Request a stay",
+    "subtitle": "Complete the form and our team will confirm availability, total rate, and check-in details.",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "pickDate": "Pick a date",
+    "rooms": "Rooms",
+    "guests": "Guests",
+    "email": "Email",
+    "phone": "Phone",
+    "roomsPlaceholder": "Select rooms",
+    "guestsPlaceholder": "Select guests",
+    "emailPlaceholder": "you@example.com",
+    "phonePlaceholder": "+1 (555) 000-0000",
+    "submit": "Request availability",
+    "footnote": "We respond within one business day. No charge until your stay is confirmed.",
+    "successTitle": "Request received",
+    "successBody": "Thank you. Our front desk will email or call you shortly with availability and a clear total.",
+    "anotherRequest": "Send another request",
+    "roomOption": "{count, plural, one {# room} other {# rooms}}",
+    "guestOption": "{count, plural, one {# guest} other {# guests}}",
+    "validation": {
+      "date": "Choose a date",
+      "select": "Please select",
+      "email": "Enter a valid email",
+      "phone": "Enter a valid phone number",
+      "range": "Check-out must be after check-in"
+    }
+  },
+  "Footer": {
+    "line1": "42 Merchant Lane · City center",
+    "legal": "© {year} Northline Hostel. Demo landing—replace copy and imagery for production."
+  },
+  "JsonLd": {
+    "hotelName": "Northline Hostel",
+    "hotelDesc": "Boutique-minded hostel in the city center with private and shared rooms, 24/7 staffing, and curated common spaces."
+  }
+}
